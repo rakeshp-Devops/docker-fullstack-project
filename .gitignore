@@ -1,0 +1,5 @@
+node_modules
+.env
+.mysql_data
+docker-fullstack-project_mysql_data
+
